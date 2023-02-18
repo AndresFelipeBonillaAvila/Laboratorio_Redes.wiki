@@ -8,4 +8,12 @@
 *   Simular y analizar el flujo de datos del servicioHTTP a través de la red empresarial.
 *   Sustentar los resultados obtenidos en la práctica por medio de un video.
 *  Presentar una documentación del desarrollo del laboratorioen Bitbucket/github.
-
+# MATERIALES FISICOS NECESARIO PARA LA CREACION DE LA SIMULACION
+* 1 PC
+* Cisco PACKET TRACER
+# MATERIALES NECESARIOS PARA EL DISEÑO DE LA RED.
+* 6 ROUTER 2811
+* 6 SWITCHES 2960
+* 1 MULTILAYER SWITCH 3650
+* 3 SERVIDORES 
+* 8 PC'S
