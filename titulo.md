@@ -18,9 +18,10 @@
 * 3 SERVIDORES (DHCP_Server,DNS_Server,Web Server)
 * 8 PC'S
 
-## CONFIGURACION
-# CONFIGURACION INTRANET BOG
-En esta intranet utilizamos una asignacion de IP's de forma dinamica utilizando el protocolo DHCP para que los pc (que se encuentran divididos en vlans) se asignaran una ip de acuerdo a los rangos que definimos al realizar el proceso de subneteo
+#  CONFIGURACION
+##  CONFIGURACION INTRANET BOG
+### CONFIGURACION DHCP_Server
+En esta intranet utilizamos una asignacion de IP's de forma dinamica utilizando el protocolo DHCP para que los pc (que se encuentran divididos en vlans) los PC's se asignaran una ip de acuerdo a los rangos que definimos al realizar el proceso de subneteo
 
 ![image](https://user-images.githubusercontent.com/110069945/219848196-1c82712e-4d01-45bd-9226-96676d805619.png)
 
