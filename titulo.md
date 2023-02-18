@@ -19,3 +19,14 @@
 * 8 PC'S
 
 ## CONFIGURACION
+# CONFIGURACION INTRANET BOG
+En esta intranet utilizamos una asignacion de IP's de forma dinamica utilizando el protocolo DHCP para que los pc (que se encuentran divididos en vlans) se asignaran una ip de acuerdo a los rangos que definimos al realizar el proceso de subneteo
+![image](https://user-images.githubusercontent.com/110069945/219848196-1c82712e-4d01-45bd-9226-96676d805619.png)
+En la anterior imagen podemos observar las Vlans en las que se divide esta intranet que son
+VLAN 50 Ing 172.21.0.1    172.21.3.255
+VLAN 100 Tech 172.21.4.1   172.21.7.255
+VLAN 99 Native/serverPool 172.21.8.1   172.21.11.255
+
+
+
+
