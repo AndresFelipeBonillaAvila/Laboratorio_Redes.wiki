@@ -31,5 +31,14 @@ En la anterior imagen podemos observar las Vlans en las que se divide esta intra
 * VLAN 99 Native/serverPool 172.21.8.1b - 172.21.11.255
 MASCARA DE SUBRED: 255.255.255.252
 
+### CONFIGURACION SWITCHES (SW1,SW2,SW3)
+![image](https://user-images.githubusercontent.com/110069945/219851779-981c053a-2e7a-4122-9168-1892e0b1bf2e.png)
 
+En esta imagen podemos observar una parte ilustrativa de la configuración de los switches (específicamente de el sw2) donde podemos observar como los switches estan configurados para reconocer las tres Vlans que conforman la INTRANET BOG
+
+### CONFIGURACION PC's
+
+![image](https://user-images.githubusercontent.com/110069945/219851976-e19fadaa-1536-4f0f-b6aa-b028bc446414.png)
+
+En esta imagen podemos observar como este PC obtiene su dirección IP a partir de el protocolo DHCP que habíamos configurado anteriormente además de que podemos observar como la ip que le fue designada se encuentra entre los limites que habíamos establecido anteriormente ya que este computador pertenece a la VLAN 50 de ING junto con el PC 3, lo mismo ocurre con los peces que forman parte de la VLAN 100 TECH (PC 2-4) la dirección IP que se les asigna automáticamente esta entre el rango definido para su VLAN
 
