@@ -42,3 +42,5 @@ En esta imagen podemos observar una parte ilustrativa de la configuración de lo
 
 En esta imagen podemos observar como este PC obtiene su dirección IP a partir de el protocolo DHCP que habíamos configurado anteriormente además de que podemos observar como la ip que le fue designada se encuentra entre los limites que habíamos establecido anteriormente ya que este computador pertenece a la VLAN 50 de ING junto con el PC 3, lo mismo ocurre con los peces que forman parte de la VLAN 100 TECH (PC 2-4) la dirección IP que se les asigna automáticamente esta entre el rango definido para su VLAN
 
+## CONFIGURACION DMZ
+## CONFIGURACION INTERNET
