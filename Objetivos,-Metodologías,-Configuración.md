@@ -45,7 +45,18 @@ En esta imagen podemos observar como este PC obtiene su dirección IP a partir d
 ### CONFIGURACION ROUTER BOG
 ![image](https://user-images.githubusercontent.com/110069945/219908110-dbdf0825-a276-4e68-b773-f8911ce0ff14.png)
 
-En la anterior imagen podemos observar como se configuro el router que permite la salida y entrada de datos a la intranet BOG, aqui podemos observar el protocolo de routing EIGRP, y la conexión entre el router al servidor DHCPS mediante 
+En la anterior imagen podemos observar como se configuro el router que permite la salida y entrada de datos a la intranet BOG, aqui podemos observar el protocolo de routing EIGRP, y la conexión entre el router al servidor DHCPS mediante el comando ip helper-addres.
 
 ## CONFIGURACION DMZ
 ## CONFIGURACION INTERNET
+### ISP_BOG
+![image](https://user-images.githubusercontent.com/110069945/219908425-1164e7f1-c744-4fe1-a2cd-f7120c082370.png)
+### ISP_FL
+![image](https://user-images.githubusercontent.com/110069945/219908440-1decfabd-087a-42be-98d4-6b5c3a75a405.png)
+### ISP_NET
+![image](https://user-images.githubusercontent.com/110069945/219908475-232f8177-8704-40a3-ac09-feaf62d82a8a.png)
+### ISP_ESP
+![image](https://user-images.githubusercontent.com/110069945/219908516-dfdc3945-c118-4b20-a53e-8c5bff5867b6.png)
+En las anteriores imágenes podemos observar la configuración de los cuatro router que forman la parte de internet en nuestra red, se puede ver el como se realizo el routing en cada uno de los router aunque claro en caso de los routers que se encuentran a los costados (ISP_BOG, ISP_ESP) estos no solo tienen el cuenta la network internar sino tambien tienen utilizan las networks que permiten concetar esta zona al resto de la red 
+
+##  CONFIGURACION INTRANET MAD
