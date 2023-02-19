@@ -9,6 +9,3 @@
 1. lo primero que hicimos en la configuración de el DHCP fue agregar los rangos de las IP en el servidor físico que utilizaría cada VLAN.
 2. luego le definimos un default gateway para el servidor 
 3. para permitir el acceso al servidor DHCP lo realizamos desde un llamado desde el router a la interfaz utilizando el comando ip helper-address
-## DNS
-1. 
-#  flujo bidireccional 
