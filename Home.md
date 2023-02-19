@@ -1,1 +1,1 @@
-Welcome to the Laboratorio_Redes wiki!
+![image](https://user-images.githubusercontent.com/110069945/219907098-9dcc34c5-c9c9-4d27-9a46-8e3879e2409f.png)
