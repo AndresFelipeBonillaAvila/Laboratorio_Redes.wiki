@@ -3,12 +3,12 @@
 # ¿Qué servicio IPv4 se debe configurar?
 ## los servicios IPv4 que se tuvieron que configurar fueron la asignacion dinamica de la IP's mediante el protocolo DHCP y el protocolo HTTP
 # ¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)y/o rutas estáticas?
-## R// la configuración de el protocolo de routing EIGRP la realizamos en la intranet Bogotá y en la intranet madrid
+## R// la configuración de el protocolo de routing EIGRP la realizamos en todos los routers de la topología
 # SERVICIOS DE RED CONFIGURADOS
-## IP
-las IP's son asignadas automaticamente por el protocolo DHCP
-## DHCP
-la configuracion que realizamos en el DHCP fue 
-## HTTP
-
+## DHCP 
+1. lo primero que hicimos en la configuración de el DHCP fue agregar los rangos de las IP en el servidor físico que utilizaría cada VLAN.
+2. luego le definimos un default gateway para el servidor 
+3. para permitir el acceso al servidor DHCP lo realizamos desde un llamado desde el router a la interfaz utilizando el comando ip helper-address
+## DNS
+1. 
 #  flujo bidireccional 
