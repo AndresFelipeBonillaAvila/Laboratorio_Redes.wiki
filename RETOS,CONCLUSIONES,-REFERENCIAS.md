@@ -7,3 +7,6 @@ Durante el desarrollo de el laboratorio se nos presentaron algunos problemas el 
 # REFERENCIAS
 Configuring IP Addressing and IP Services Features. Cisco Documentation. Disponible en: https://tinyurl.com/y3uur4wz
 Configuring IP Access Lists. Cisco Documentation. Disponible en: https://tinyurl.com/y6p93k5c
+Configuración DHCP en routers CISCO | | UPV https://www.youtube.com/watch?v=FL0HC_N9wxk&t=10s
+Configuración de la Traducción de dirección de red y la Traducción de direcciones de puerto estáticas para la admisión de un servidor Web interno. 
+https://www.cisco.com/c/es_mx/support/docs/long-reach-ethernet-lre-digital-subscriber-line-xdsl/asymmetric-digital-subscriber-line-adsl/12905-827spat.html
